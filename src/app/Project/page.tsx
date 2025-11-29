@@ -16,17 +16,17 @@ export default function ProjectsPage() {
     {
       title: "Tourist Website",
       stack: "React, Tailwind, Motion",
-      video: "/My Website 1.mp4",
+      video: "/Website_1.mp4",
     },
     {
       title: "Store Website",
       stack: "React, Tailwind, Three.js, GSAP",
-      video: "/Website_1.mp4",
+      video: "/Website_2.mp4",
     },
     {
       title: "Game Website",
       stack: "Next.js, Tailwind, GSAP",
-      video: "/Website_2.mp4",
+      video: "/Website_3.mp4",
     },
   ];
 

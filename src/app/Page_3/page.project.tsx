@@ -122,7 +122,7 @@ const Project = () => {
             <video
               id="project_video_1"
               className="project_video_one"
-              src="/My Website 1.mp4"
+              src="/Website_1.mp4"
               muted
             ></video>
           </div>
@@ -148,7 +148,7 @@ const Project = () => {
             <video
               id="project_video_2"
               className="project_video_one"
-              src="/Website_1.mp4"
+              src="/Website_2.mp4"
               muted
             ></video>
           </div>
@@ -174,7 +174,7 @@ const Project = () => {
             <video
               id="project_video_3"
               className="project_video_one"
-              src="/Website_2.mp4"
+              src="/Website_3.mp4"
               muted
             ></video>
           </div>
