@@ -1,30 +1,30 @@
 # 👔 My Portfolio Website
 
-**Современное и анимированное портфолио веб-разработчика**, созданное с акцентом на чистый код, плавные анимации и отличный пользовательский опыт.
+**Modern animated portfolio for a web developer**, created with emphasis on clean code, smooth animations, and outstanding user experience.
 
-## 🎯 О проекте
+## 🎯 About the Project
 
-Это моё актуальное портфолио, которое демонстрирует не только навыки разработки, но и внимание к деталям, типографике и анимациям. Сайт полностью адаптивен и оптимизирован под все устройства.
+This is my current personal portfolio website. It demonstrates not only technical skills, but also attention to design details, typography, and high-quality animations. The site is fully responsive and performs excellently on all devices.
 
 ## ✨ Key Features
 
-- 🎨 Современный минималистичный дизайн с тёмной темой
-- ⚡ Плавные анимации и микровзаимодействия (GSAP / Framer Motion / CSS)
-- 📱 Полностью адаптивный и мобильно-ориентированный интерфейс
-- 🚀 Быстрая загрузка и отличная производительность (Next.js)
-- 📋 Разделы: About, Projects, Skills, Contact
-- 🔗 Интеграция с социальными сетями и GitHub
-- 📧 Функциональная форма обратной связи
+- 🎨 Modern minimalist design with dark theme
+- ⚡ Smooth animations and micro-interactions (GSAP)
+- 📱 Fully responsive and mobile-first interface
+- 🚀 Fast performance powered by Next.js App Router
+- 📋 Clear sections: About, Projects, Skills, Contact
+- 🔗 Social media and GitHub integration
+- 📧 Working contact form
 
-## 🛠 Технологический стек
+## 🛠 Tech Stack
 
 **Frontend:**
 - Next.js 14+ (App Router)
 - React 18 + TypeScript
 - TailwindCSS
-- GSAP (анимации)
+- GSAP (animations)
 
-**Дополнительно:**
-- Адаптивная вёрстка
-- SEO-оптимизация
-- Чистый и масштабируемый код
+**Additional:**
+- Fully responsive layout
+- SEO optimization
+- Clean, maintainable and scalable code
